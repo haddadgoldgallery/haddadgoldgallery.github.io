@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haddadgoldgallery.github.io/sitemap.xml
